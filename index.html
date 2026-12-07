@@ -1,0 +1,1072 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>🚀 Blogging Level-Up Challenge | Grade 5</title>
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Kid-Friendly Google Fonts: Fredoka (Headers) & Nunito (Body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@600;700;800;900&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome for crisp toolbar & mission icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <!-- Canvas Confetti for celebratory bursts -->
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.2/dist/confetti.browser.min.js"></script>
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            display: ['Fredoka', 'sans-serif'],
+            sans: ['Nunito', 'sans-serif'],
+          },
+          animation: {
+            'bounce-slow': 'bounce 2.5s infinite',
+            'pop': 'pop 0.35s cubic-bezier(0.175, 0.885, 0.32, 1.275)',
+            'wiggle': 'wiggle 0.4s ease-in-out',
+          },
+          keyframes: {
+            pop: {
+              '0%': { transform: 'scale(0.92)' },
+              '50%': { transform: 'scale(1.04)' },
+              '100%': { transform: 'scale(1)' },
+            },
+            wiggle: {
+              '0%, 100%': { transform: 'rotate(0deg)' },
+              '25%': { transform: 'rotate(-2deg)' },
+              '75%': { transform: 'rotate(2deg)' },
+            }
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    body {
+      font-family: 'Nunito', sans-serif;
+      background-color: #f0f7ff;
+      background-image:
+        radial-gradient(at 10% 10%, rgba(16, 185, 129, 0.12) 0px, transparent 50%),
+        radial-gradient(at 90% 15%, rgba(99, 102, 241, 0.14) 0px, transparent 50%),
+        radial-gradient(at 50% 90%, rgba(168, 85, 247, 0.12) 0px, transparent 50%);
+      min-height: 100vh;
+    }
+
+    h1, h2, h3, .font-display {
+      font-family: 'Fredoka', sans-serif;
+    }
+
+    /* Tactile 3D button press effect */
+    .btn-3d {
+      transition: transform 0.12s ease, box-shadow 0.12s ease, filter 0.15s ease;
+    }
+    .btn-3d:active:not(:disabled) {
+      transform: translateY(4px);
+      box-shadow: 0 2px 0 rgba(0, 0, 0, 0.2) !important;
+    }
+
+    /* Smooth custom checkbox styling */
+    .check-card {
+      transition: all 0.2s cubic-bezier(0.25, 0.8, 0.25, 1);
+    }
+    .check-card:hover {
+      transform: translateY(-2px);
+    }
+
+    /* Custom scrollbar */
+    ::-webkit-scrollbar {
+      width: 10px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #e2e8f0;
+      border-radius: 999px;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #94a3b8;
+      border-radius: 999px;
+    }
+  </style>
+</head>
+<body class="text-slate-800 antialiased selection:bg-amber-200 selection:text-slate-900 pb-16">
+
+  <!-- TOP SAFETY BANNER -->
+  <div class="bg-gradient-to-r from-amber-400 via-yellow-300 to-amber-400 border-b-4 border-amber-500 shadow-md">
+    <div class="max-w-5xl mx-auto px-4 py-3.5 flex flex-col sm:flex-row items-center gap-3 text-slate-900">
+      <div class="flex-shrink-0 bg-white text-amber-600 w-12 h-12 rounded-2xl flex items-center justify-center text-2xl shadow-sm border-2 border-amber-500">
+        🛡️
+      </div>
+      <p class="text-base sm:text-lg font-extrabold leading-snug text-center sm:text-left">
+        <span class="uppercase tracking-wide bg-amber-900 text-amber-100 px-2.5 py-0.5 rounded-lg text-sm mr-1.5 align-middle">Safety First</span>
+        Always use our class <span class="underline decoration-amber-700 decoration-2">teacher-managed Blogger account</span>. Never share personal info (last name, address, school name, or photos of faces), and <span class="bg-white/80 px-1.5 py-0.5 rounded-md text-red-700">ALWAYS get teacher approval</span> before clicking Publish!
+      </p>
+    </div>
+  </div>
+
+  <!-- MAIN CONTAINER -->
+  <main class="max-w-5xl mx-auto px-4 sm:px-6 pt-6 sm:pt-8">
+
+    <!-- HEADER & HELPER TOGGLE -->
+    <header class="flex flex-col md:flex-row items-center justify-between gap-4 mb-6">
+      <div class="text-center md:text-left">
+        <div class="inline-flex items-center gap-2 bg-white px-4 py-1.5 rounded-full shadow-sm border-2 border-indigo-100 text-indigo-700 font-extrabold text-sm sm:text-base mb-2">
+          <span>🎒 Grade 5 Digital Creators</span>
+          <span>•</span>
+          <span>Blogger Edition</span>
+        </div>
+        <h1 class="text-3xl sm:text-5xl font-bold text-slate-900 tracking-tight flex items-center justify-center md:justify-start gap-3">
+          <span class="inline-block animate-bounce-slow">🚀</span>
+          <span>Blogging Level-Up Challenge</span>
+        </h1>
+        <p class="text-lg sm:text-xl text-slate-600 font-bold mt-1">
+          Complete all 3 missions step-by-step to become a Certified Grade 5 Blogger!
+        </p>
+      </div>
+
+      <!-- Toolbar Quick-Tip Helper Button & Sound Toggle -->
+      <div class="flex items-center gap-3 flex-shrink-0">
+        <button
+          id="soundToggleBtn"
+          onclick="toggleSound()"
+          title="Toggle Sound Effects"
+          class="btn-3d bg-white hover:bg-slate-50 text-slate-700 border-2 border-slate-300 shadow-[0_4px_0_#cbd5e1] rounded-2xl p-3.5 text-xl font-bold flex items-center justify-center"
+          aria-label="Toggle Sound Effects">
+          <i id="soundIcon" class="fa-solid fa-volume-high text-indigo-600"></i>
+        </button>
+
+        <button
+          id="helperToggleBtn"
+          onclick="toggleHelperDrawer()"
+          class="btn-3d bg-amber-400 hover:bg-amber-300 text-slate-900 border-2 border-amber-600 shadow-[0_4px_0_#d97706] rounded-2xl px-5 py-3.5 text-lg font-extrabold flex items-center gap-2.5">
+          <span class="text-2xl">💡</span>
+          <span>Blogger Icon Helper</span>
+          <i id="helperChevron" class="fa-solid fa-chevron-down text-sm transition-transform duration-200"></i>
+        </button>
+      </div>
+    </header>
+
+    <!-- COLLAPSIBLE BLOGGER QUICK-TIP HELPER DRAWER -->
+    <section
+      id="helperDrawer"
+      class="hidden mb-7 bg-white rounded-3xl border-4 border-amber-400 shadow-xl p-5 sm:p-6 animate-pop">
+      <div class="flex items-center justify-between mb-4">
+        <h2 class="text-xl sm:text-2xl font-bold text-slate-900 flex items-center gap-2">
+          <span>🧰</span> Blogger Toolbar Quick-Tip Guide
+        </h2>
+        <button
+          onclick="toggleHelperDrawer()"
+          class="text-slate-500 hover:text-slate-800 bg-slate-100 hover:bg-slate-200 rounded-xl px-3 py-1.5 font-extrabold text-sm">
+          Close ✕
+        </button>
+      </div>
+      <p class="text-base sm:text-lg text-slate-600 font-bold mb-4">
+        Stuck finding a button in Blogger? Look for these icons at the top of your post editor:
+      </p>
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-3.5">
+        <!-- Bold -->
+        <div class="bg-emerald-50 border-2 border-emerald-200 rounded-2xl p-3.5 flex flex-col items-center text-center">
+          <div class="w-12 h-12 rounded-xl bg-white border-2 border-emerald-400 flex items-center justify-center font-black text-2xl text-slate-900 shadow-sm mb-2">
+            B
+          </div>
+          <span class="font-extrabold text-emerald-900 text-lg">Bold</span>
+          <span class="text-sm font-bold text-emerald-700 mt-0.5">Highlight words first, then click <b>B</b>!</span>
+        </div>
+
+        <!-- Italic -->
+        <div class="bg-blue-50 border-2 border-blue-200 rounded-2xl p-3.5 flex flex-col items-center text-center">
+          <div class="w-12 h-12 rounded-xl bg-white border-2 border-blue-400 flex items-center justify-center font-serif italic font-black text-2xl text-slate-900 shadow-sm mb-2">
+            I
+          </div>
+          <span class="font-extrabold text-blue-900 text-lg">Italic</span>
+          <span class="text-sm font-bold text-blue-700 mt-0.5">Slants words to make them stand out.</span>
+        </div>
+
+        <!-- Heading -->
+        <div class="bg-indigo-50 border-2 border-indigo-200 rounded-2xl p-3.5 flex flex-col items-center text-center">
+          <div class="px-3 h-12 rounded-xl bg-white border-2 border-indigo-400 flex items-center justify-center font-extrabold text-base text-slate-900 shadow-sm mb-2 gap-1">
+            <span>Normal</span>
+            <i class="fa-solid fa-caret-down text-xs text-slate-500"></i>
+          </div>
+          <span class="font-extrabold text-indigo-900 text-lg">Heading Menu</span>
+          <span class="text-sm font-bold text-indigo-700 mt-0.5">Click "Normal" and pick <b>Heading</b>.</span>
+        </div>
+
+        <!-- Insert Image -->
+        <div class="bg-purple-50 border-2 border-purple-200 rounded-2xl p-3.5 flex flex-col items-center text-center">
+          <div class="w-12 h-12 rounded-xl bg-white border-2 border-purple-400 flex items-center justify-center text-xl text-purple-700 shadow-sm mb-2">
+            <i class="fa-regular fa-image"></i>
+          </div>
+          <span class="font-extrabold text-purple-900 text-lg">Insert Image</span>
+          <span class="text-sm font-bold text-purple-700 mt-0.5">Adds a safe hobby picture to your post.</span>
+        </div>
+
+        <!-- Preview -->
+        <div class="bg-amber-50 border-2 border-amber-300 rounded-2xl p-3.5 flex flex-col items-center text-center">
+          <div class="px-3 h-12 rounded-xl bg-white border-2 border-amber-400 flex items-center justify-center font-extrabold text-base text-amber-800 shadow-sm mb-2 gap-1.5">
+            <i class="fa-regular fa-eye"></i>
+            <span>Preview</span>
+          </div>
+          <span class="font-extrabold text-amber-900 text-lg">Preview Post</span>
+          <span class="text-sm font-bold text-amber-800 mt-0.5">Test Phone, Tablet & Desktop views!</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- OVERALL PROGRESS BAR & INTERACTIVE STEPPER -->
+    <section class="bg-white rounded-3xl p-5 sm:p-6 shadow-lg border-2 border-slate-200 mb-7">
+      <!-- Overall XP / Task Bar -->
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-3">
+        <div class="flex items-center gap-2">
+          <span class="text-xl">⭐</span>
+          <span class="font-extrabold text-lg text-slate-800">Overall Quest Progress</span>
+        </div>
+        <span id="overallProgressText" class="font-extrabold text-base sm:text-lg text-indigo-700 bg-indigo-50 px-3.5 py-1 rounded-full border border-indigo-200">
+          0 of 14 Tasks Complete (0%)
+        </span>
+      </div>
+      <div class="w-full h-5 bg-slate-100 rounded-full overflow-hidden border-2 border-slate-200 p-0.5 mb-6">
+        <div
+          id="overallProgressBar"
+          class="h-full rounded-full bg-gradient-to-r from-emerald-500 via-blue-500 to-purple-600 transition-all duration-500 ease-out"
+          style="width: 0%">
+        </div>
+      </div>
+
+      <!-- Visual Stepper Navigation -->
+      <div class="grid grid-cols-1 sm:grid-cols-4 gap-3 items-stretch">
+        <!-- Step 1 Tab -->
+        <button
+          id="tab-1"
+          onclick="selectLevel(1)"
+          class="step-tab group relative flex items-center gap-3 p-3.5 rounded-2xl border-3 text-left transition-all cursor-pointer">
+          <div id="tab-badge-1" class="w-11 h-11 rounded-xl flex items-center justify-center font-display font-bold text-xl flex-shrink-0">
+            1
+          </div>
+          <div class="min-w-0">
+            <div class="text-xs font-extrabold uppercase tracking-wider opacity-80">Level 1 • Easy</div>
+            <div class="font-display font-bold text-lg truncate">Blog Starter</div>
+          </div>
+          <span id="tab-status-1" class="ml-auto text-xl"></span>
+        </button>
+
+        <!-- Step 2 Tab -->
+        <button
+          id="tab-2"
+          onclick="selectLevel(2)"
+          class="step-tab group relative flex items-center gap-3 p-3.5 rounded-2xl border-3 text-left transition-all cursor-pointer">
+          <div id="tab-badge-2" class="w-11 h-11 rounded-xl flex items-center justify-center font-display font-bold text-xl flex-shrink-0">
+            2
+          </div>
+          <div class="min-w-0">
+            <div class="text-xs font-extrabold uppercase tracking-wider opacity-80">Level 2 • Medium</div>
+            <div class="font-display font-bold text-lg truncate">Blog Designer</div>
+          </div>
+          <span id="tab-status-2" class="ml-auto text-xl"></span>
+        </button>
+
+        <!-- Step 3 Tab -->
+        <button
+          id="tab-3"
+          onclick="selectLevel(3)"
+          class="step-tab group relative flex items-center gap-3 p-3.5 rounded-2xl border-3 text-left transition-all cursor-pointer">
+          <div id="tab-badge-3" class="w-11 h-11 rounded-xl flex items-center justify-center font-display font-bold text-xl flex-shrink-0">
+            3
+          </div>
+          <div class="min-w-0">
+            <div class="text-xs font-extrabold uppercase tracking-wider opacity-80">Level 3 • Hard</div>
+            <div class="font-display font-bold text-lg truncate">Blogging Master</div>
+          </div>
+          <span id="tab-status-3" class="ml-auto text-xl"></span>
+        </button>
+
+        <!-- Step 4: Certified Blogger Badge Tab -->
+        <button
+          id="tab-4"
+          onclick="openCertificateIfReady()"
+          class="step-tab flex items-center gap-3 p-3.5 rounded-2xl border-2 border-dashed border-amber-400 bg-amber-50/70 text-amber-900 text-left transition-all hover:bg-amber-100">
+          <div id="tab-badge-4" class="w-11 h-11 rounded-xl bg-amber-200 text-amber-800 flex items-center justify-center text-2xl flex-shrink-0">
+            🏆
+          </div>
+          <div class="min-w-0">
+            <div class="text-xs font-extrabold uppercase tracking-wider text-amber-700">Final Goal</div>
+            <div class="font-display font-bold text-lg truncate">Certified Blogger!</div>
+          </div>
+        </button>
+      </div>
+    </section>
+
+    <!-- DYNAMIC LEVEL CHALLENGE CARD CONTAINER -->
+    <section id="levelCardContainer" class="transition-all duration-300">
+      <!-- Rendered via JavaScript -->
+    </section>
+
+    <!-- FOOTER RESET / TEACHER CONTROLS -->
+    <footer class="mt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-slate-500 text-base font-bold px-2">
+      <div>
+        💡 Tip: Check off each box as you finish it in Blogger!
+      </div>
+      <button
+        onclick="confirmResetModal()"
+        class="text-slate-600 hover:text-red-600 bg-white hover:bg-red-50 border-2 border-slate-200 hover:border-red-200 px-4 py-2 rounded-xl transition-colors flex items-center gap-2">
+        <i class="fa-solid fa-rotate-left"></i>
+        <span>Reset Progress for Next Student</span>
+      </button>
+    </footer>
+  </main>
+
+  <!-- CELEBRATION CERTIFICATE MODAL (LEVEL 3 COMPLETION) -->
+  <div
+    id="certificateModal"
+    class="hidden fixed inset-0 z-50 bg-slate-900/75 backdrop-blur-sm flex items-center justify-center p-4 overflow-y-auto">
+    <div class="bg-white rounded-3xl max-w-2xl w-full border-8 border-amber-400 shadow-2xl overflow-hidden animate-pop my-auto">
+      <!-- Top Ribbon -->
+      <div class="bg-gradient-to-r from-purple-700 via-indigo-700 to-purple-700 text-white px-6 py-6 text-center relative">
+        <div class="text-5xl sm:text-6xl mb-2 animate-bounce">🏆</div>
+        <div class="inline-block bg-amber-400 text-slate-900 font-extrabold uppercase tracking-widest text-xs sm:text-sm px-3.5 py-1 rounded-full mb-2">
+          Official Grade 5 Award
+        </div>
+        <h2 class="text-3xl sm:text-4xl font-display font-bold tracking-tight">
+          Certified Blogging Master!
+        </h2>
+      </div>
+
+      <!-- Certificate Body -->
+      <div class="p-6 sm:p-8 text-center bg-gradient-to-b from-amber-50/60 to-white">
+        <p class="text-lg sm:text-xl font-bold text-slate-600 mb-3">
+          This awesome award certifies that
+        </p>
+
+        <!-- First Name Input (Safety Reminder Included!) -->
+        <div class="max-w-md mx-auto mb-4">
+          <label for="studentFirstName" class="block text-sm font-extrabold uppercase tracking-wide text-purple-700 mb-1.5">
+            Type Your First Name Only (Remember Safety Rule 🛡️):
+          </label>
+          <input
+            id="studentFirstName"
+            type="text"
+            maxlength="24"
+            placeholder="e.g., Maya"
+            oninput="updateCertificateName(this.value)"
+            class="w-full text-center font-display font-bold text-2xl sm:text-3xl text-indigo-900 bg-white border-4 border-indigo-300 focus:border-purple-600 focus:outline-none rounded-2xl px-4 py-3 shadow-inner"
+          />
+        </div>
+
+        <p class="text-lg sm:text-xl font-bold text-slate-700 leading-relaxed max-w-xl mx-auto mb-6">
+          has successfully completed <span class="text-emerald-700 font-extrabold">Level 1 (Blog Starter)</span>,
+          <span class="text-blue-700 font-extrabold">Level 2 (Blog Designer)</span>, and
+          <span class="text-purple-700 font-extrabold">Level 3 (Blogging Master)</span> while following all online safety rules!
+        </p>
+
+        <!-- Earned Badges Row -->
+        <div class="grid grid-cols-3 gap-3 max-w-lg mx-auto mb-7">
+          <div class="bg-emerald-100 border-2 border-emerald-400 rounded-2xl p-3">
+            <div class="text-2xl mb-1">🌱</div>
+            <div class="font-extrabold text-emerald-900 text-sm sm:text-base">Blog Starter</div>
+          </div>
+          <div class="bg-blue-100 border-2 border-blue-400 rounded-2xl p-3">
+            <div class="text-2xl mb-1">🎨</div>
+            <div class="font-extrabold text-blue-900 text-sm sm:text-base">Blog Designer</div>
+          </div>
+          <div class="bg-purple-100 border-2 border-purple-400 rounded-2xl p-3">
+            <div class="text-2xl mb-1">👑</div>
+            <div class="font-extrabold text-purple-900 text-sm sm:text-base">Blogging Master</div>
+          </div>
+        </div>
+
+        <!-- Teacher Callout Box -->
+        <div class="bg-amber-100 border-2 border-amber-400 rounded-2xl p-4 mb-6 text-amber-950 font-extrabold text-base sm:text-lg">
+          ✋ Raise your hand and show this screen to your teacher before publishing!
+        </div>
+
+        <!-- Modal Buttons -->
+        <div class="flex flex-col sm:flex-row items-center justify-center gap-3">
+          <button
+            onclick="closeCertificateModal()"
+            class="btn-3d w-full sm:w-auto bg-indigo-600 hover:bg-indigo-500 text-white border-2 border-indigo-800 shadow-[0_4px_0_#312e81] rounded-2xl px-6 py-3.5 text-lg font-extrabold">
+            Back to Challenge
+          </button>
+          <button
+            onclick="resetAllProgress()"
+            class="btn-3d w-full sm:w-auto bg-slate-200 hover:bg-slate-300 text-slate-800 border-2 border-slate-400 shadow-[0_4px_0_#64748b] rounded-2xl px-6 py-3.5 text-lg font-extrabold">
+            🔄 Reset for Next Student
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- CUSTOM RESET CONFIRMATION MODAL (No browser confirm()!) -->
+  <div
+    id="resetConfirmModal"
+    class="hidden fixed inset-0 z-50 bg-slate-900/60 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-white rounded-3xl max-w-md w-full border-4 border-slate-300 shadow-2xl p-6 text-center animate-pop">
+      <div class="text-5xl mb-3">🔄</div>
+      <h3 class="text-2xl font-display font-bold text-slate-900 mb-2">Start Fresh?</h3>
+      <p class="text-lg text-slate-600 font-bold mb-6">
+        This will clear all checkmarks so a new student can begin Level 1.
+      </p>
+      <div class="flex items-center justify-center gap-3">
+        <button
+          onclick="closeResetModal()"
+          class="btn-3d flex-1 bg-slate-200 hover:bg-slate-300 text-slate-800 border-2 border-slate-400 shadow-[0_4px_0_#64748b] rounded-2xl py-3 text-lg font-extrabold">
+          Cancel
+        </button>
+        <button
+          onclick="resetAllProgress()"
+          class="btn-3d flex-1 bg-red-500 hover:bg-red-400 text-white border-2 border-red-700 shadow-[0_4px_0_#991b1b] rounded-2xl py-3 text-lg font-extrabold">
+          Yes, Reset!
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- TOAST MESSAGE BOX (Friendly nudge if student clicks locked button or previews) -->
+  <div
+    id="toastMessage"
+    class="hidden fixed bottom-6 left-1/2 -translate-x-1/2 z-50 bg-slate-900 text-white px-6 py-3.5 rounded-2xl shadow-2xl border-2 border-amber-400 font-extrabold text-base sm:text-lg flex items-center gap-3 max-w-md w-[92%] text-center justify-center">
+    <span id="toastIcon">✨</span>
+    <span id="toastText">Message here</span>
+  </div>
+
+  <script>
+    /**
+     * LEVEL DATA CONFIGURATION
+     * Structured clearly for Grade 5 readability and progressive skill building.
+     */
+    const LEVELS = {
+      1: {
+        id: 1,
+        difficulty: "EASY",
+        title: "Blog Starter",
+        emoji: "🌱",
+        badgeText: "Level 1 • Easy",
+        mission: "Create your very first blog draft about your favorite hobby!",
+        theme: {
+          cardBorder: "border-emerald-500",
+          headerBg: "bg-gradient-to-r from-emerald-600 via-teal-600 to-emerald-600",
+          softBg: "bg-emerald-50",
+          softBorder: "border-emerald-200",
+          stepNumBg: "bg-emerald-600 text-white",
+          accentText: "text-emerald-800",
+          checkBgActive: "bg-emerald-100 border-emerald-500 text-emerald-950",
+          checkBoxActive: "bg-emerald-600 border-emerald-600 text-white",
+          btnEnabled: "bg-emerald-500 hover:bg-emerald-400 text-white border-emerald-700 shadow-[0_5px_0_#047857]",
+          tabActive: "bg-emerald-600 text-white border-emerald-800 shadow-md scale-[1.02]",
+          tabCompleted: "bg-emerald-50 text-emerald-900 border-emerald-400",
+          tabDefault: "bg-white text-slate-700 border-slate-200 hover:border-emerald-300"
+        },
+        steps: [
+          {
+            icon: "fa-solid fa-plus",
+            text: "Click <strong>+ New Post</strong> in our class Blogger dashboard."
+          },
+          {
+            icon: "fa-solid fa-heading",
+            text: "Type a short, fun <strong>Title</strong> at the top."
+          },
+          {
+            icon: "fa-solid fa-pen-nib",
+            text: "Write <strong>3 short sentences</strong> about your favorite hobby."
+          },
+          {
+            icon: "fa-solid fa-bold",
+            text: "Highlight your title or main topic and click <strong>B (Bold)</strong> to make it stand out."
+          }
+        ],
+        checklist: [
+          { id: "l1_1", text: "I opened a new post in the class Blogger account." },
+          { id: "l1_2", text: "I wrote a simple, clear title." },
+          { id: "l1_3", text: "I typed 3 complete sentences about my hobby." },
+          { id: "l1_4", text: "I used Bold formatting." },
+          { id: "l1_5", text: "My post has no personal information." }
+        ],
+        ctaText: "Complete Level 1 & Unlock Level 2! ➡️"
+      },
+      2: {
+        id: 2,
+        difficulty: "MEDIUM",
+        title: "Blog Designer",
+        emoji: "🎨",
+        badgeText: "Level 2 • Medium",
+        mission: "Upgrade your post with structure, style, and a great picture!",
+        theme: {
+          cardBorder: "border-blue-600",
+          headerBg: "bg-gradient-to-r from-blue-600 via-indigo-600 to-blue-600",
+          softBg: "bg-blue-50",
+          softBorder: "border-blue-200",
+          stepNumBg: "bg-blue-600 text-white",
+          accentText: "text-blue-900",
+          checkBgActive: "bg-blue-100 border-blue-600 text-blue-950",
+          checkBoxActive: "bg-blue-600 border-blue-600 text-white",
+          btnEnabled: "bg-blue-600 hover:bg-blue-500 text-white border-blue-800 shadow-[0_5px_0_#1e3a8a]",
+          tabActive: "bg-blue-600 text-white border-blue-800 shadow-md scale-[1.02]",
+          tabCompleted: "bg-blue-50 text-blue-900 border-blue-400",
+          tabDefault: "bg-white text-slate-700 border-slate-200 hover:border-blue-300"
+        },
+        steps: [
+          {
+            icon: "fa-solid fa-layer-group",
+            text: "Add a <strong>Heading</strong> above your paragraph to organize your topic."
+          },
+          {
+            icon: "fa-solid fa-italic",
+            text: "Make important words <strong>Bold</strong> or <em>Italic</em> so readers notice them."
+          },
+          {
+            icon: "fa-regular fa-image",
+            text: "Click the <strong>Insert Image</strong> icon and add a safe, copyright-free picture of your hobby."
+          },
+          {
+            icon: "fa-solid fa-spell-check",
+            text: "Read your post out loud to <strong>check spelling</strong> and neat spacing."
+          }
+        ],
+        checklist: [
+          { id: "l2_1", text: "I added a clear Heading." },
+          { id: "l2_2", text: "I formatted key words with Bold or Italics." },
+          { id: "l2_3", text: "I inserted 1 safe, matching image (no personal photos)." },
+          { id: "l2_4", text: "I checked my spelling and capital letters." }
+        ],
+        ctaText: "Complete Level 2 & Unlock Level 3! ➡️"
+      },
+      3: {
+        id: 3,
+        difficulty: "DIFFICULT",
+        title: "Blogging Master",
+        emoji: "👑",
+        badgeText: "Level 3 • Difficult",
+        mission: "Polish your post like a pro, test how it looks, and pass the Teacher Safety Check!",
+        theme: {
+          cardBorder: "border-purple-600",
+          headerBg: "bg-gradient-to-r from-purple-700 via-fuchsia-600 to-amber-500",
+          softBg: "bg-purple-50",
+          softBorder: "border-purple-200",
+          stepNumBg: "bg-purple-700 text-white",
+          accentText: "text-purple-950",
+          checkBgActive: "bg-purple-100 border-purple-600 text-purple-950",
+          checkBoxActive: "bg-purple-700 border-purple-700 text-white",
+          btnEnabled: "bg-gradient-to-r from-purple-600 to-amber-500 hover:brightness-105 text-white border-purple-900 shadow-[0_5px_0_#4c1d95]",
+          tabActive: "bg-purple-700 text-white border-purple-950 shadow-md scale-[1.02]",
+          tabCompleted: "bg-purple-50 text-purple-900 border-purple-400",
+          tabDefault: "bg-white text-slate-700 border-slate-200 hover:border-purple-300"
+        },
+        steps: [
+          {
+            icon: "fa-solid fa-align-left",
+            text: "Organize your writing into <strong>clear headings and neat paragraphs</strong>."
+          },
+          {
+            icon: "fa-solid fa-wand-magic-sparkles",
+            text: "Check that your <strong>image and creative text formatting</strong> look balanced and easy to read."
+          },
+          {
+            icon: "fa-solid fa-mobile-screen-button",
+            text: "Click <strong>Preview</strong> in Blogger and test how your post looks on <strong>Desktop, Tablet, and Phone</strong> views."
+          },
+          {
+            icon: "fa-solid fa-shield-halved",
+            text: "Review all <strong>Safety Rules</strong> and raise your hand for <strong>Teacher Approval</strong> before publishing!"
+          }
+        ],
+        checklist: [
+          { id: "l3_1", text: "My post has clear headings and well-organized paragraphs." },
+          { id: "l3_2", text: "My image and text styles look neat and creative." },
+          { id: "l3_3", text: "I used the Preview button to check Desktop and Mobile views." },
+          { id: "l3_4", text: "I checked all safety rules (no private info)." },
+          { id: "l3_5", text: "✋ Teacher Approval Checked!", isTeacherSpecial: true }
+        ],
+        ctaText: "Claim Blogging Master Badge! 🏆"
+      }
+    };
+
+    /**
+     * APPLICATION STATE
+     */
+    const STORAGE_KEY = "grade5_blogging_challenge_v1";
+    let state = {
+      currentLevel: 1,
+      unlockedLevels: [1],
+      checkedItems: {},
+      completedLevels: [],
+      studentName: "",
+      soundEnabled: true
+    };
+
+    // Load saved progress if available
+    function loadState() {
+      try {
+        const saved = localStorage.getItem(STORAGE_KEY);
+        if (saved) {
+          const parsed = JSON.parse(saved);
+          state = { ...state, ...parsed };
+        }
+      } catch (err) {
+        console.warn("Could not load saved state:", err);
+      }
+    }
+
+    function saveState() {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+      } catch (err) {
+        console.warn("Could not save state:", err);
+      }
+    }
+
+    /**
+     * WEB AUDIO API SOUND EFFECTS (Zero external audio files!)
+     */
+    let audioCtx = null;
+    function playTone(type) {
+      if (!state.soundEnabled) return;
+      try {
+        if (!audioCtx) {
+          audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+        }
+        if (audioCtx.state === "suspended") {
+          audioCtx.resume();
+        }
+        const now = audioCtx.currentTime;
+        const osc = audioCtx.createOscillator();
+        const gain = audioCtx.createGain();
+        osc.connect(gain);
+        gain.connect(audioCtx.destination);
+
+        if (type === "check") {
+          osc.type = "sine";
+          osc.frequency.setValueAtTime(523.25, now); // C5
+          osc.frequency.exponentialRampToValueAtTime(783.99, now + 0.12); // G5
+          gain.gain.setValueAtTime(0.15, now);
+          gain.gain.exponentialRampToValueAtTime(0.001, now + 0.16);
+          osc.start(now);
+          osc.stop(now + 0.17);
+        } else if (type === "uncheck") {
+          osc.type = "sine";
+          osc.frequency.setValueAtTime(392.0, now);
+          osc.frequency.exponentialRampToValueAtTime(293.66, now + 0.1);
+          gain.gain.setValueAtTime(0.1, now);
+          gain.gain.exponentialRampToValueAtTime(0.001, now + 0.12);
+          osc.start(now);
+          osc.stop(now + 0.13);
+        } else if (type === "levelup") {
+          const notes = [523.25, 659.25, 783.99, 1046.5]; // C5 E5 G5 C6
+          notes.forEach((freq, idx) => {
+            const o = audioCtx.createOscillator();
+            const g = audioCtx.createGain();
+            o.type = "triangle";
+            o.connect(g);
+            g.connect(audioCtx.destination);
+            o.frequency.setValueAtTime(freq, now + idx * 0.09);
+            g.gain.setValueAtTime(0.16, now + idx * 0.09);
+            g.gain.exponentialRampToValueAtTime(0.001, now + idx * 0.09 + 0.25);
+            o.start(now + idx * 0.09);
+            o.stop(now + idx * 0.09 + 0.26);
+          });
+        }
+      } catch (e) {
+        // Ignore audio restrictions if browser blocks
+      }
+    }
+
+    function toggleSound() {
+      state.soundEnabled = !state.soundEnabled;
+      saveState();
+      updateSoundIcon();
+      if (state.soundEnabled) playTone("check");
+    }
+
+    function updateSoundIcon() {
+      const icon = document.getElementById("soundIcon");
+      if (!icon) return;
+      if (state.soundEnabled) {
+        icon.className = "fa-solid fa-volume-high text-indigo-600";
+      } else {
+        icon.className = "fa-solid fa-volume-xmark text-slate-400";
+      }
+    }
+
+    /**
+     * HELPER DRAWER TOGGLE
+     */
+    function toggleHelperDrawer() {
+      const drawer = document.getElementById("helperDrawer");
+      const chevron = document.getElementById("helperChevron");
+      const isHidden = drawer.classList.contains("hidden");
+      if (isHidden) {
+        drawer.classList.remove("hidden");
+        chevron.classList.add("rotate-180");
+        playTone("check");
+      } else {
+        drawer.classList.add("hidden");
+        chevron.classList.remove("rotate-180");
+      }
+    }
+
+    /**
+     * TOAST NOTIFICATION
+     */
+    let toastTimeout = null;
+    function showToast(icon, message) {
+      const toast = document.getElementById("toastMessage");
+      document.getElementById("toastIcon").textContent = icon;
+      document.getElementById("toastText").textContent = message;
+      toast.classList.remove("hidden");
+      toast.classList.add("animate-pop");
+
+      clearTimeout(toastTimeout);
+      toastTimeout = setTimeout(() => {
+        toast.classList.add("hidden");
+      }, 3200);
+    }
+
+    /**
+     * NAVIGATION & CHECKLIST LOGIC
+     */
+    function selectLevel(levelId) {
+      state.currentLevel = levelId;
+      saveState();
+      renderApp();
+    }
+
+    function toggleChecklistItem(itemId, levelId) {
+      const nextVal = !state.checkedItems[itemId];
+      state.checkedItems[itemId] = nextVal;
+
+      if (nextVal) {
+        playTone("check");
+      } else {
+        playTone("uncheck");
+        // If unchecking an item in a completed level, remove from completedLevels
+        state.completedLevels = state.completedLevels.filter(id => id !== levelId);
+      }
+
+      saveState();
+      renderApp();
+    }
+
+    function isLevelChecklistComplete(levelId) {
+      const level = LEVELS[levelId];
+      return level.checklist.every(item => Boolean(state.checkedItems[item.id]));
+    }
+
+    function completeCurrentLevel(levelId) {
+      if (!isLevelChecklistComplete(levelId)) {
+        showToast("☝️", "Check off all boxes in your Success Checklist first!");
+        return;
+      }
+
+      if (!state.completedLevels.includes(levelId)) {
+        state.completedLevels.push(levelId);
+      }
+
+      playTone("levelup");
+      launchConfetti(levelId === 3 ? 140 : 75);
+
+      if (levelId < 3) {
+        const nextLevel = levelId + 1;
+        if (!state.unlockedLevels.includes(nextLevel)) {
+          state.unlockedLevels.push(nextLevel);
+        }
+        state.currentLevel = nextLevel;
+        saveState();
+        renderApp();
+        showToast("🎉", `Awesome job! Level ${nextLevel} (${LEVELS[nextLevel].title}) is now active!`);
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      } else {
+        // Level 3 Completed!
+        saveState();
+        renderApp();
+        openCertificateModal();
+      }
+    }
+
+    function openCertificateIfReady() {
+      if (isLevelChecklistComplete(3) || state.completedLevels.includes(3)) {
+        openCertificateModal();
+      } else {
+        showToast("🏆", "Finish Levels 1, 2, and 3 to unlock your Blogging Master Certificate!");
+      }
+    }
+
+    function openCertificateModal() {
+      const modal = document.getElementById("certificateModal");
+      const input = document.getElementById("studentFirstName");
+      input.value = state.studentName || "";
+      modal.classList.remove("hidden");
+      launchConfetti(160);
+    }
+
+    function closeCertificateModal() {
+      document.getElementById("certificateModal").classList.add("hidden");
+    }
+
+    function updateCertificateName(val) {
+      state.studentName = val;
+      saveState();
+    }
+
+    function confirmResetModal() {
+      document.getElementById("resetConfirmModal").classList.remove("hidden");
+    }
+
+    function closeResetModal() {
+      document.getElementById("resetConfirmModal").classList.add("hidden");
+    }
+
+    function resetAllProgress() {
+      state = {
+        currentLevel: 1,
+        unlockedLevels: [1],
+        checkedItems: {},
+        completedLevels: [],
+        studentName: "",
+        soundEnabled: state.soundEnabled
+      };
+      saveState();
+      closeResetModal();
+      closeCertificateModal();
+      renderApp();
+      showToast("✨", "All set! Ready for the next Grade 5 Blogger!");
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+
+    function launchConfetti(particleCount = 80) {
+      if (typeof confetti === "function") {
+        confetti({
+          particleCount: particleCount,
+          spread: 75,
+          origin: { y: 0.6 },
+          colors: ["#10b981", "#3b82f6", "#8b5cf6", "#f59e0b", "#ec4899"]
+        });
+      }
+    }
+
+    /**
+     * RENDER UI
+     */
+    function renderProgressAndStepper() {
+      // Calculate total tasks across all 3 levels
+      const allItems = [
+        ...LEVELS[1].checklist,
+        ...LEVELS[2].checklist,
+        ...LEVELS[3].checklist
+      ];
+      const totalCount = allItems.length; // 14 tasks
+      const checkedCount = allItems.filter(item => state.checkedItems[item.id]).length;
+      const percent = Math.round((checkedCount / totalCount) * 100);
+
+      document.getElementById("overallProgressText").textContent =
+        `${checkedCount} of ${totalCount} Tasks Complete (${percent}%)`;
+      document.getElementById("overallProgressBar").style.width = `${percent}%`;
+
+      // Update Stepper Tabs
+      [1, 2, 3].forEach(id => {
+        const tab = document.getElementById(`tab-${id}`);
+        const badge = document.getElementById(`tab-badge-${id}`);
+        const status = document.getElementById(`tab-status-${id}`);
+        const level = LEVELS[id];
+
+        const isCurrent = state.currentLevel === id;
+        const isDone = state.completedLevels.includes(id) || isLevelChecklistComplete(id);
+        const isUnlocked = state.unlockedLevels.includes(id);
+
+        // Reset base classes
+        tab.className = "step-tab group relative flex items-center gap-3 p-3.5 rounded-2xl border-2 text-left transition-all cursor-pointer ";
+
+        if (isCurrent) {
+          tab.className += level.theme.tabActive;
+          badge.className = "w-11 h-11 rounded-xl bg-white/20 text-white flex items-center justify-center font-display font-bold text-xl flex-shrink-0";
+        } else if (isDone) {
+          tab.className += level.theme.tabCompleted;
+          badge.className = `w-11 h-11 rounded-xl ${level.theme.stepNumBg} flex items-center justify-center font-display font-bold text-xl flex-shrink-0`;
+        } else {
+          tab.className += level.theme.tabDefault;
+          badge.className = "w-11 h-11 rounded-xl bg-slate-100 text-slate-700 flex items-center justify-center font-display font-bold text-xl flex-shrink-0";
+        }
+
+        if (isDone) {
+          status.textContent = "✅";
+        } else if (!isUnlocked) {
+          status.textContent = "🔒";
+        } else {
+          status.textContent = level.emoji;
+        }
+      });
+
+      // Update Trophy Tab
+      const tab4 = document.getElementById("tab-4");
+      const allComplete = isLevelChecklistComplete(3) || state.completedLevels.includes(3);
+      if (allComplete) {
+        tab4.className = "step-tab flex items-center gap-3 p-3.5 rounded-2xl border-2 border-amber-500 bg-gradient-to-r from-amber-300 to-yellow-300 text-slate-950 text-left shadow-md cursor-pointer animate-pulse";
+      } else {
+        tab4.className = "step-tab flex items-center gap-3 p-3.5 rounded-2xl border-2 border-dashed border-amber-400 bg-amber-50/70 text-amber-900 text-left transition-all hover:bg-amber-100 cursor-pointer";
+      }
+    }
+
+    function renderActiveLevelCard() {
+      const level = LEVELS[state.currentLevel];
+      const t = level.theme;
+      const isComplete = isLevelChecklistComplete(level.id);
+      const checkedInLevel = level.checklist.filter(i => state.checkedItems[i.id]).length;
+
+      const stepsHtml = level.steps.map((step, index) => `
+        <div class="flex items-start gap-4 bg-white p-4 sm:p-5 rounded-2xl border-2 ${t.softBorder} shadow-sm">
+          <div class="w-11 h-11 sm:w-12 sm:h-12 rounded-2xl ${t.stepNumBg} flex items-center justify-center font-display font-bold text-xl sm:text-2xl flex-shrink-0 shadow-sm">
+            ${index + 1}
+          </div>
+          <div class="flex-1 pt-0.5">
+            <p class="text-lg sm:text-xl font-bold text-slate-800 leading-snug">
+              ${step.text}
+            </p>
+          </div>
+          <div class="hidden sm:flex w-11 h-11 rounded-xl ${t.softBg} ${t.accentText} items-center justify-center text-lg flex-shrink-0">
+            <i class="${step.icon}"></i>
+          </div>
+        </div>
+      `).join("");
+
+      const checklistHtml = level.checklist.map(item => {
+        const checked = Boolean(state.checkedItems[item.id]);
+        const isTeacherSpecial = Boolean(item.isTeacherSpecial);
+
+        let cardStyle = "bg-white border-slate-200 text-slate-800 hover:border-slate-300";
+        if (checked) {
+          cardStyle = t.checkBgActive;
+        } else if (isTeacherSpecial) {
+          cardStyle = "bg-amber-50 border-amber-400 text-amber-950 hover:bg-amber-100/80";
+        }
+
+        let boxStyle = "bg-white border-slate-300 text-transparent";
+        if (checked) {
+          boxStyle = t.checkBoxActive;
+        } else if (isTeacherSpecial) {
+          boxStyle = "bg-white border-amber-500 text-transparent";
+        }
+
+        return `
+          <button
+            type="button"
+            onclick="toggleChecklistItem('${item.id}', ${level.id})"
+            aria-pressed="${checked}"
+            class="check-card w-full text-left flex items-center gap-4 p-4 sm:p-5 rounded-2xl border-3 ${cardStyle} shadow-sm cursor-pointer select-none">
+            <div class="w-9 h-9 sm:w-10 sm:h-10 rounded-xl border-3 ${boxStyle} flex items-center justify-center text-lg sm:text-xl flex-shrink-0 transition-colors">
+              <i class="fa-solid fa-check"></i>
+            </div>
+            <span class="text-lg sm:text-xl font-extrabold leading-snug ${checked ? 'line-through opacity-85' : ''}">
+              ${item.text}
+            </span>
+            ${isTeacherSpecial && !checked ? `
+              <span class="ml-auto hidden sm:inline-block bg-amber-400 text-amber-950 text-xs font-extrabold uppercase tracking-wider px-3 py-1 rounded-full flex-shrink-0">
+                Adult Check
+              </span>
+            ` : ''}
+          </button>
+        `;
+      }).join("");
+
+      const ctaClasses = isComplete
+        ? `${t.btnEnabled} cursor-pointer animate-pop`
+        : "bg-slate-200 text-slate-500 border-slate-300 shadow-[0_4px_0_#cbd5e1] cursor-not-allowed";
+
+      const container = document.getElementById("levelCardContainer");
+      container.innerHTML = `
+        <article class="bg-white rounded-3xl border-4 ${t.cardBorder} shadow-2xl overflow-hidden animate-pop">
+          <!-- Colored Level Header Banner -->
+          <div class="${t.headerBg} text-white px-6 py-6 sm:px-8 sm:py-7">
+            <div class="flex flex-wrap items-center justify-between gap-3 mb-2">
+              <span class="inline-flex items-center gap-2 bg-white/20 backdrop-blur-xs px-4 py-1 rounded-full font-extrabold text-sm sm:text-base uppercase tracking-wider">
+                <span>${level.emoji}</span>
+                <span>${level.badgeText}</span>
+              </span>
+              <span class="bg-black/25 px-4 py-1 rounded-full font-extrabold text-sm sm:text-base">
+                Checklist: ${checkedInLevel} / ${level.checklist.length} Done
+              </span>
+            </div>
+
+            <h2 class="text-3xl sm:text-4xl font-display font-bold tracking-tight mb-3">
+              Level ${level.id}: ${level.title}
+            </h2>
+
+            <!-- Mission Callout -->
+            <div class="bg-white/95 text-slate-900 rounded-2xl p-4 sm:p-5 shadow-md flex items-start sm:items-center gap-3.5">
+              <div class="text-2xl sm:text-3xl flex-shrink-0">🎯</div>
+              <div>
+                <div class="text-xs font-extrabold uppercase tracking-wider text-slate-500">Your Mission</div>
+                <div class="text-lg sm:text-xl font-extrabold text-slate-900 leading-snug">
+                  ${level.mission}
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Two-Column Body on Large Screens: Steps + Interactive Checklist -->
+          <div class="p-6 sm:p-8 ${t.softBg}/40 grid grid-cols-1 lg:grid-cols-12 gap-7">
+            <!-- Left Column: Step-by-Step Instructions -->
+            <div class="lg:col-span-6 flex flex-col">
+              <div class="flex items-center gap-2.5 mb-4">
+                <span class="text-2xl">📋</span>
+                <h3 class="text-2xl font-display font-bold text-slate-900">Step-by-Step Guide</h3>
+              </div>
+              <div class="space-y-3.5 flex-1">
+                ${stepsHtml}
+              </div>
+            </div>
+
+            <!-- Right Column: Success Checklist -->
+            <div class="lg:col-span-6 flex flex-col">
+              <div class="flex items-center justify-between gap-2 mb-4">
+                <div class="flex items-center gap-2.5">
+                  <span class="text-2xl">✅</span>
+                  <h3 class="text-2xl font-display font-bold text-slate-900">Success Checklist</h3>
+                </div>
+                <span class="text-sm font-extrabold ${t.accentText} ${t.softBg} px-3 py-1 rounded-full border ${t.softBorder}">
+                  Tap each box!
+                </span>
+              </div>
+
+              <div class="space-y-3 flex-1">
+                ${checklistHtml}
+              </div>
+            </div>
+          </div>
+
+          <!-- Bottom Action Bar -->
+          <div class="bg-slate-50 border-t-2 border-slate-200 px-6 py-5 sm:px-8 flex flex-col sm:flex-row items-center justify-between gap-4">
+            <div class="text-base sm:text-lg font-extrabold text-slate-600 text-center sm:text-left">
+              ${isComplete
+                ? "🌟 All checklist items complete! Click the button to level up!"
+                : `Check all ${level.checklist.length} boxes above to unlock the next step!`}
+            </div>
+
+            <button
+              type="button"
+              onclick="completeCurrentLevel(${level.id})"
+              class="btn-3d w-full sm:w-auto border-2 rounded-2xl px-7 py-4 text-lg sm:text-xl font-extrabold transition-all flex items-center justify-center gap-2 ${ctaClasses}">
+              <span>${level.ctaText}</span>
+            </button>
+          </div>
+        </article>
+      `;
+    }
+
+    function renderApp() {
+      updateSoundIcon();
+      renderProgressAndStepper();
+      renderActiveLevelCard();
+    }
+
+    // Initialize on load
+    window.addEventListener("DOMContentLoaded", () => {
+      loadState();
+      renderApp();
+    });
+  </script>
+</body>
+</html>
